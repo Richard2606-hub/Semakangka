@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    background-color: #fbfbfa;
+    color: #0f172a;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.editorial-card {
+  @apply bg-white border border-slate-200/90 rounded-xl shadow-[0_1px_2px_rgba(15,23,42,0.04)];
+}
+
+.code-surface {
+  @apply bg-slate-950 text-slate-100 font-mono text-xs rounded-lg p-3.5 overflow-x-auto leading-relaxed;
+}

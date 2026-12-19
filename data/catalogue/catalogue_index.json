@@ -1,0 +1,880 @@
+[
+  {
+    "table_id": "dosm_cpi_headline_2010",
+    "title": "Malaysia Consumer Price Index (CPI) — Headline & Food Groups (Base 2010=100)",
+    "title_ms": "Indeks Harga Pengguna (IHP) Malaysia — Keseluruhan & Makanan (Asas 2010=100)",
+    "source": "OpenDOSM / Department of Statistics Malaysia",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/cpi_2d",
+    "domain": "cpi",
+    "units": "index (2010=100) and % YoY",
+    "frequency": "annual",
+    "base_year": 2010,
+    "price_basis": "index",
+    "period_start": "2010",
+    "period_end": "2026",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "year",
+      "headline_cpi",
+      "food_cpi",
+      "housing_cpi",
+      "transport_cpi",
+      "headline_yoy_pct",
+      "food_yoy_pct",
+      "entity"
+    ],
+    "value_columns": [
+      "headline_cpi",
+      "food_cpi",
+      "housing_cpi",
+      "transport_cpi",
+      "headline_yoy_pct",
+      "food_yoy_pct"
+    ],
+    "entity_column": "entity",
+    "time_column": "year",
+    "notes": "Official annual CPI series with base year 2010=100. Food & Non-Alcoholic Beverages rose 18.84% from 2020 to 2025 (5 years) and 39.06% from 2014 to 2025 (11 years), and 42.45% from 2014 to 2026.",
+    "file_name": "dosm_cpi_headline_2010.csv",
+    "row_count": 17,
+    "tags": [
+      "cpi",
+      "ihp",
+      "inflation",
+      "inflasi",
+      "food prices",
+      "harga makanan",
+      "cost of living",
+      "kos sara hidup"
+    ]
+  },
+  {
+    "table_id": "dosm_cpi_rebased_2020",
+    "title": "Malaysia Consumer Price Index (CPI) — Rebased Series (Base 2020=100)",
+    "title_ms": "Indeks Harga Pengguna (IHP) Malaysia — Siri Asas Semula (Asas 2020=100)",
+    "source": "OpenDOSM / Department of Statistics Malaysia",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/cpi_headline_rebased",
+    "domain": "cpi",
+    "units": "index (2020=100)",
+    "frequency": "annual",
+    "base_year": 2020,
+    "price_basis": "index",
+    "period_start": "2015",
+    "period_end": "2026",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "year",
+      "entity",
+      "headline_cpi_2020",
+      "food_cpi_2020",
+      "headline_yoy_pct",
+      "food_yoy_pct"
+    ],
+    "value_columns": [
+      "headline_cpi_2020",
+      "food_cpi_2020",
+      "headline_yoy_pct",
+      "food_yoy_pct"
+    ],
+    "entity_column": "entity",
+    "time_column": "year",
+    "notes": "Rebased CPI table where 2020=100. Do NOT mix index levels with the 2010=100 table without rebasing.",
+    "file_name": "dosm_cpi_rebased_2020.csv",
+    "row_count": 12,
+    "tags": [
+      "cpi",
+      "ihp",
+      "rebased",
+      "base year 2020",
+      "food",
+      "inflation",
+      "inflasi"
+    ]
+  },
+  {
+    "table_id": "dosm_lfs_unemployment_monthly",
+    "title": "Malaysia Monthly Labour Force Survey — Unemployment & Participation Rates",
+    "title_ms": "Survei Tenaga Buruh Bulanan Malaysia — Kadar Pengangguran & Penyertaan",
+    "source": "OpenDOSM / Department of Statistics Malaysia",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/lfs_month",
+    "domain": "labour",
+    "units": "% (rates) and thousands (persons)",
+    "frequency": "monthly",
+    "base_year": null,
+    "price_basis": "rate",
+    "period_start": "2019-01",
+    "period_end": "2026-06",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "date",
+      "year",
+      "month",
+      "entity",
+      "unemployment_rate_pct",
+      "lfpr_pct",
+      "labour_force_thousands",
+      "unemployed_thousands",
+      "employed_thousands"
+    ],
+    "value_columns": [
+      "unemployment_rate_pct",
+      "lfpr_pct",
+      "labour_force_thousands",
+      "unemployed_thousands",
+      "employed_thousands"
+    ],
+    "entity_column": "entity",
+    "time_column": "date",
+    "notes": "Monthly principal labour force statistics. Unemployment rate fell from 4.6% in 2021 to 3.2% in 2024 and 3.0% in 2025.",
+    "file_name": "dosm_lfs_unemployment_monthly.csv",
+    "row_count": 90,
+    "tags": [
+      "unemployment",
+      "pengangguran",
+      "labour force",
+      "tenaga buruh",
+      "jobs",
+      "pekerjaan",
+      "lfpr"
+    ]
+  },
+  {
+    "table_id": "dosm_lfs_state_annual",
+    "title": "Malaysia Annual Unemployment Rate by State (2019-2025)",
+    "title_ms": "Kadar Pengangguran Tahunan Malaysia Mengikut Negeri (2019-2025)",
+    "source": "OpenDOSM / Department of Statistics Malaysia",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/lfs_state",
+    "domain": "labour",
+    "units": "%",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "rate",
+    "period_start": "2019",
+    "period_end": "2025",
+    "geography": [
+      "Johor",
+      "Kedah",
+      "Kelantan",
+      "Melaka",
+      "Negeri Sembilan",
+      "Pahang",
+      "Pulau Pinang",
+      "Perak",
+      "Perlis",
+      "Selangor",
+      "Terengganu",
+      "Sabah",
+      "Sarawak",
+      "W.P. Kuala Lumpur",
+      "W.P. Labuan",
+      "W.P. Putrajaya"
+    ],
+    "columns": [
+      "year",
+      "state",
+      "unemployment_rate_pct",
+      "lfpr_pct"
+    ],
+    "value_columns": [
+      "unemployment_rate_pct",
+      "lfpr_pct"
+    ],
+    "entity_column": "state",
+    "time_column": "year",
+    "notes": "State-level annual unemployment rates. Sabah consistently records the highest state unemployment rate (~7.5% in 2024, 7.3% in 2025).",
+    "file_name": "dosm_lfs_state_annual.csv",
+    "row_count": 112,
+    "tags": [
+      "unemployment",
+      "pengangguran",
+      "state",
+      "negeri",
+      "sabah",
+      "selangor",
+      "ranking"
+    ]
+  },
+  {
+    "table_id": "dosm_gdp_annual",
+    "title": "Malaysia Annual GDP — Nominal (Current Prices) & Real (Constant 2015 Prices)",
+    "title_ms": "KDNK Tahunan Malaysia — Nominal (Harga Semasa) & Benar (Harga Malar 2015)",
+    "source": "OpenDOSM / Department of Statistics Malaysia",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/gdp_annual",
+    "domain": "gdp",
+    "units": "RM Million, %, and RM per capita",
+    "frequency": "annual",
+    "base_year": 2015,
+    "price_basis": "real",
+    "period_start": "2015",
+    "period_end": "2026",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "year",
+      "gdp_nominal_rm_mil",
+      "gdp_real_2015_rm_mil",
+      "population_thousands",
+      "entity",
+      "gdp_deflator_2015",
+      "nominal_growth_pct",
+      "real_growth_pct",
+      "gdp_per_capita_nominal_rm",
+      "gdp_per_capita_real_rm"
+    ],
+    "value_columns": [
+      "gdp_nominal_rm_mil",
+      "gdp_real_2015_rm_mil",
+      "nominal_growth_pct",
+      "real_growth_pct",
+      "gdp_per_capita_nominal_rm",
+      "gdp_per_capita_real_rm",
+      "gdp_deflator_2015"
+    ],
+    "entity_column": "entity",
+    "time_column": "year",
+    "notes": "Contains both nominal GDP and real GDP (constant 2015 prices). Note: From 2019 to 2024, nominal GDP grew 27.66%, whereas real GDP grew 15.49%. Real GDP grew 5.10% in 2024 and 4.70% in 2025.",
+    "file_name": "dosm_gdp_annual.csv",
+    "row_count": 12,
+    "tags": [
+      "gdp",
+      "kdnk",
+      "economic growth",
+      "pertumbuhan ekonomi",
+      "nominal",
+      "real",
+      "benar",
+      "per capita"
+    ]
+  },
+  {
+    "table_id": "dosm_gdp_quarterly",
+    "title": "Malaysia Quarterly Real GDP Year-on-Year Growth (%)",
+    "title_ms": "Pertumbuhan KDNK Benar Suku Tahunan Malaysia (%)",
+    "source": "OpenDOSM / Department of Statistics Malaysia",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/gdp_qtr_real",
+    "domain": "gdp",
+    "units": "% YoY",
+    "frequency": "quarterly",
+    "base_year": 2015,
+    "price_basis": "real",
+    "period_start": "2019-Q1",
+    "period_end": "2026-Q2",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "quarter",
+      "real_gdp_yoy_pct",
+      "entity",
+      "year"
+    ],
+    "value_columns": [
+      "real_gdp_yoy_pct"
+    ],
+    "entity_column": "entity",
+    "time_column": "quarter",
+    "notes": "Quarterly real GDP YoY growth rate (constant 2015 prices). Note pandemic base-effect spike in 2021-Q2 (+15.9%) and 2022-Q3 (+14.1%).",
+    "file_name": "dosm_gdp_quarterly.csv",
+    "row_count": 30,
+    "tags": [
+      "gdp",
+      "kdnk",
+      "quarterly",
+      "suku tahunan",
+      "growth"
+    ]
+  },
+  {
+    "table_id": "dosm_household_income_poverty",
+    "title": "Malaysia Household Income, Gini & Poverty Incidence by State",
+    "title_ms": "Pendapatan Isi Rumah, Gini & Insiden Kemiskinan Mengikut Negeri",
+    "source": "OpenDOSM / Household Income & Expenditure Survey (HIES)",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/hh_poverty_state",
+    "domain": "poverty",
+    "units": "RM/month (income), % (poverty rate), ratio (Gini)",
+    "frequency": "biennial",
+    "base_year": null,
+    "price_basis": "nominal",
+    "period_start": "2019",
+    "period_end": "2025",
+    "geography": [
+      "Malaysia",
+      "Sabah",
+      "Kelantan",
+      "Sarawak",
+      "Kedah",
+      "Perak",
+      "Terengganu",
+      "Pahang",
+      "Perlis",
+      "Negeri Sembilan",
+      "Johor",
+      "Melaka",
+      "Pulau Pinang",
+      "Selangor",
+      "W.P. Kuala Lumpur",
+      "W.P. Labuan",
+      "W.P. Putrajaya"
+    ],
+    "columns": [
+      "year",
+      "state",
+      "median_income_rm",
+      "mean_income_rm",
+      "absolute_poverty_pct",
+      "relative_poverty_pct",
+      "gini_coefficient"
+    ],
+    "value_columns": [
+      "median_income_rm",
+      "mean_income_rm",
+      "absolute_poverty_pct",
+      "relative_poverty_pct",
+      "gini_coefficient"
+    ],
+    "entity_column": "state",
+    "time_column": "year",
+    "notes": "Sabah has the highest absolute poverty rate across all survey years (19.7% in 2022; 17.73% in 2024; 16.75% in 2025), followed by Kelantan and Sarawak. W.P. Kuala Lumpur has the highest median household income.",
+    "file_name": "dosm_household_income_poverty.csv",
+    "row_count": 68,
+    "tags": [
+      "poverty",
+      "kemiskinan",
+      "income",
+      "pendapatan",
+      "gini",
+      "sabah",
+      "kelantan",
+      "sarawak",
+      "state",
+      "negeri"
+    ]
+  },
+  {
+    "table_id": "dosm_population_state",
+    "title": "Malaysia Mid-Year Population Estimates by State (2018-2026)",
+    "title_ms": "Anggaran Penduduk Pertengahan Tahun Malaysia Mengikut Negeri (2018-2026)",
+    "source": "OpenDOSM / Department of Statistics Malaysia",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/population_state",
+    "domain": "population",
+    "units": "thousands of persons",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "count",
+    "period_start": "2018",
+    "period_end": "2026",
+    "geography": [
+      "Malaysia",
+      "Selangor",
+      "Johor",
+      "Sabah",
+      "Perak",
+      "Sarawak",
+      "Kedah",
+      "W.P. Kuala Lumpur",
+      "Kelantan",
+      "Pulau Pinang",
+      "Pahang",
+      "Terengganu",
+      "Negeri Sembilan",
+      "Melaka",
+      "Perlis",
+      "W.P. Putrajaya",
+      "W.P. Labuan"
+    ],
+    "columns": [
+      "year",
+      "state",
+      "population_thousands"
+    ],
+    "value_columns": [
+      "population_thousands"
+    ],
+    "entity_column": "state",
+    "time_column": "year",
+    "notes": "Population in thousands by state and national total. Used as denominator for per-capita calculations.",
+    "file_name": "dosm_population_state.csv",
+    "row_count": 153,
+    "tags": [
+      "population",
+      "penduduk",
+      "demographics",
+      "per capita",
+      "per kapita",
+      "state"
+    ]
+  },
+  {
+    "table_id": "dosm_wages_median",
+    "title": "Malaysia Formal Sector Median & Mean Monthly Wages — Nominal & Real (2015 RM)",
+    "title_ms": "Gaji Penengah & Purata Bulanan Sektor Formal Malaysia — Nominal & Benar",
+    "source": "OpenDOSM / Salaries & Wages Survey",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/formal_wages",
+    "domain": "wages",
+    "units": "RM/month",
+    "frequency": "annual",
+    "base_year": 2015,
+    "price_basis": "nominal",
+    "period_start": "2019",
+    "period_end": "2025",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "year",
+      "median_wage_nominal_rm",
+      "mean_wage_nominal_rm",
+      "entity",
+      "cpi_2010",
+      "median_wage_real_2015_rm",
+      "mean_wage_real_2015_rm"
+    ],
+    "value_columns": [
+      "median_wage_nominal_rm",
+      "mean_wage_nominal_rm",
+      "median_wage_real_2015_rm",
+      "mean_wage_real_2015_rm"
+    ],
+    "entity_column": "entity",
+    "time_column": "year",
+    "notes": "From 2019 to 2025, nominal median wage rose 19.16% (RM2,442 to RM2,910), while real inflation-adjusted median wage rose only 6.69%.",
+    "file_name": "dosm_wages_median.csv",
+    "row_count": 7,
+    "tags": [
+      "wages",
+      "gaji",
+      "salary",
+      "median wage",
+      "gaji penengah",
+      "nominal",
+      "real",
+      "inflation"
+    ]
+  },
+  {
+    "table_id": "dosm_external_trade",
+    "title": "Malaysia Annual External Trade — Exports, Imports & Trade Balance (RM Billion)",
+    "title_ms": "Perdagangan Luar Tahunan Malaysia — Eksport, Import & Imbangan Dagangan",
+    "source": "OpenDOSM / MATRADE",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/trade_annual",
+    "domain": "trade",
+    "units": "RM Billion",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "nominal",
+    "period_start": "2018",
+    "period_end": "2026",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "year",
+      "exports_rm_bil",
+      "imports_rm_bil",
+      "entity",
+      "trade_balance_rm_bil",
+      "total_trade_rm_bil"
+    ],
+    "value_columns": [
+      "exports_rm_bil",
+      "imports_rm_bil",
+      "trade_balance_rm_bil",
+      "total_trade_rm_bil"
+    ],
+    "entity_column": "entity",
+    "time_column": "year",
+    "notes": "Malaysia maintained a trade surplus every year from 2018 to 2026. Exports reached RM1,508.5B in 2024 and RM1,592.4B in 2025.",
+    "file_name": "dosm_external_trade.csv",
+    "row_count": 9,
+    "tags": [
+      "trade",
+      "perdagangan",
+      "exports",
+      "eksport",
+      "imports",
+      "import",
+      "surplus",
+      "lebihan dagangan"
+    ]
+  },
+  {
+    "table_id": "bnm_opr_history",
+    "title": "Bank Negara Malaysia Overnight Policy Rate (OPR) — Year-End Rate (%)",
+    "title_ms": "Kadar Dasar Semalaman (OPR) Bank Negara Malaysia — Akhir Tahun (%)",
+    "source": "Bank Negara Malaysia (BNM)",
+    "source_url": "https://api.bnm.gov.my/public/opr",
+    "domain": "opr",
+    "units": "% (and basis points)",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "rate",
+    "period_start": "2018",
+    "period_end": "2026",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "year",
+      "opr_pct",
+      "entity",
+      "opr_bps"
+    ],
+    "value_columns": [
+      "opr_pct",
+      "opr_bps"
+    ],
+    "entity_column": "entity",
+    "time_column": "year",
+    "notes": "Year-end BNM OPR. From 2021 (1.75%) to 2023 (3.00%), OPR rose by 1.25 percentage points (125 basis points), which equals a 71.43% relative increase — a frequent pct-vs-pp trap in news.",
+    "file_name": "bnm_opr_history.csv",
+    "row_count": 9,
+    "tags": [
+      "opr",
+      "interest rate",
+      "kadar faedah",
+      "bnm",
+      "bank negara",
+      "monetary policy",
+      "basis points"
+    ]
+  },
+  {
+    "table_id": "bnm_exchange_rates",
+    "title": "Bank Negara Malaysia Annual Average Exchange Rates (MYR/USD, MYR/SGD, MYR/EUR)",
+    "title_ms": "Kadar Pertukaran Purata Tahunan BNM (MYR/USD, MYR/SGD, MYR/EUR)",
+    "source": "Bank Negara Malaysia (BNM)",
+    "source_url": "https://api.bnm.gov.my/public/exchange-rate",
+    "domain": "fx",
+    "units": "MYR per 1 unit foreign currency",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "rate",
+    "period_start": "2018",
+    "period_end": "2026",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "year",
+      "myr_per_usd",
+      "myr_per_sgd",
+      "myr_per_eur",
+      "entity"
+    ],
+    "value_columns": [
+      "myr_per_usd",
+      "myr_per_sgd",
+      "myr_per_eur"
+    ],
+    "entity_column": "entity",
+    "time_column": "year",
+    "notes": "Annual average Ringgit exchange rates. Higher MYR/USD means weaker Ringgit.",
+    "file_name": "bnm_exchange_rates.csv",
+    "row_count": 9,
+    "tags": [
+      "ringgit",
+      "myr",
+      "usd",
+      "sgd",
+      "exchange rate",
+      "kadar tukaran",
+      "currency",
+      "mata wang"
+    ]
+  },
+  {
+    "table_id": "bnm_household_debt",
+    "title": "Bank Negara Malaysia Household Debt (% of GDP & RM Billion)",
+    "title_ms": "Hutang Isi Rumah Malaysia (% KDNK & RM Bilion)",
+    "source": "Bank Negara Malaysia (BNM)",
+    "source_url": "https://www.bnm.gov.my/publications/fsr",
+    "domain": "debt",
+    "units": "% of GDP and RM Billion",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "nominal",
+    "period_start": "2018",
+    "period_end": "2025",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "year",
+      "household_debt_pct_gdp",
+      "household_debt_rm_bil",
+      "entity"
+    ],
+    "value_columns": [
+      "household_debt_pct_gdp",
+      "household_debt_rm_bil"
+    ],
+    "entity_column": "entity",
+    "time_column": "year",
+    "notes": "Household debt spiked to 93.2% of GDP in 2020 due to GDP contraction, then moderated to 83.8% in 2024 and 83.1% in 2025 even as nominal debt rose.",
+    "file_name": "bnm_household_debt.csv",
+    "row_count": 8,
+    "tags": [
+      "household debt",
+      "hutang isi rumah",
+      "debt",
+      "hutang",
+      "bnm",
+      "gdp ratio"
+    ]
+  },
+  {
+    "table_id": "wb_asean_gdp_per_capita",
+    "title": "World Bank ASEAN Economic Indicators — Total GDP & GDP Per Capita (USD & PPP)",
+    "title_ms": "Penunjuk Ekonomi ASEAN Bank Dunia — KDNK & KDNK Per Kapita (USD & PPP)",
+    "source": "World Bank Open Data (WDI)",
+    "source_url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+    "domain": "international",
+    "units": "USD Billion (GDP), Millions (Pop), USD (per capita)",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "nominal",
+    "period_start": "2018",
+    "period_end": "2025",
+    "geography": [
+      "Singapore",
+      "Brunei",
+      "Malaysia",
+      "Thailand",
+      "Indonesia",
+      "Vietnam",
+      "Philippines",
+      "Cambodia",
+      "Laos",
+      "Myanmar"
+    ],
+    "columns": [
+      "year",
+      "country",
+      "gdp_usd_bil",
+      "population_mil",
+      "gdp_per_capita_usd",
+      "gdp_per_capita_ppp_usd"
+    ],
+    "value_columns": [
+      "gdp_usd_bil",
+      "population_mil",
+      "gdp_per_capita_usd",
+      "gdp_per_capita_ppp_usd"
+    ],
+    "entity_column": "country",
+    "time_column": "year",
+    "notes": "Indonesia has the largest total GDP in ASEAN (USD 1,396B in 2024), but Malaysia ranks 3rd in GDP per capita (USD 12,399) behind Singapore and Brunei — classic per-capita vs total trap.",
+    "file_name": "wb_asean_gdp_per_capita.csv",
+    "row_count": 80,
+    "tags": [
+      "asean",
+      "world bank",
+      "gdp per capita",
+      "kdnk per kapita",
+      "singapore",
+      "indonesia",
+      "thailand",
+      "vietnam",
+      "ranking"
+    ]
+  },
+  {
+    "table_id": "wb_global_inflation",
+    "title": "World Bank / IMF Annual Consumer Price Inflation — ASEAN & Major Economies (%)",
+    "title_ms": "Inflasi Harga Pengguna Tahunan Bank Dunia / IMF — ASEAN & Ekonomi Utama (%)",
+    "source": "World Bank / IMF World Economic Outlook",
+    "source_url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
+    "domain": "international",
+    "units": "% annual change",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "rate",
+    "period_start": "2018",
+    "period_end": "2025",
+    "geography": [
+      "Malaysia",
+      "Singapore",
+      "Indonesia",
+      "Thailand",
+      "Philippines",
+      "Vietnam",
+      "United States",
+      "United Kingdom",
+      "Euro Area",
+      "Japan"
+    ],
+    "columns": [
+      "year",
+      "country",
+      "inflation_pct"
+    ],
+    "value_columns": [
+      "inflation_pct"
+    ],
+    "entity_column": "country",
+    "time_column": "year",
+    "notes": "Annual headline CPI inflation rate across ASEAN and major global economies (2018-2025).",
+    "file_name": "wb_global_inflation.csv",
+    "row_count": 80,
+    "tags": [
+      "inflation",
+      "inflasi",
+      "global",
+      "asean",
+      "us",
+      "uk",
+      "singapore",
+      "indonesia",
+      "imf",
+      "world bank"
+    ]
+  },
+  {
+    "table_id": "imf_public_debt_gdp",
+    "title": "IMF General Government Gross Debt (% of GDP) — Malaysia, ASEAN & Major Economies",
+    "title_ms": "Hutang Kasar Kerajaan IMF (% KDNK) — Malaysia, ASEAN & Ekonomi Utama",
+    "source": "IMF World Economic Outlook",
+    "source_url": "https://www.imf.org/external/datamapper/GGXWDG_NGDP@WEO",
+    "domain": "debt",
+    "units": "% of GDP",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "rate",
+    "period_start": "2018",
+    "period_end": "2025",
+    "geography": [
+      "Malaysia",
+      "Singapore",
+      "Indonesia",
+      "Thailand",
+      "Philippines",
+      "United States",
+      "Japan",
+      "United Kingdom"
+    ],
+    "columns": [
+      "year",
+      "country",
+      "public_debt_pct_gdp"
+    ],
+    "value_columns": [
+      "public_debt_pct_gdp"
+    ],
+    "entity_column": "country",
+    "time_column": "year",
+    "notes": "General government gross debt as a share of GDP. Note: Malaysia federal statutory debt (~64%) differs from IMF general government gross debt (~70.4% in 2024).",
+    "file_name": "imf_public_debt_gdp.csv",
+    "row_count": 64,
+    "tags": [
+      "public debt",
+      "hutang negara",
+      "government debt",
+      "hutang kerajaan",
+      "imf",
+      "fiscal",
+      "gdp"
+    ]
+  },
+  {
+    "table_id": "dosm_tourism_arrivals",
+    "title": "Tourism Malaysia / OpenDOSM International Tourist Arrivals & Receipts (2018-2025)",
+    "title_ms": "Ketibaan Pelancong Antarabangsa & Pendapatan Pelancongan Malaysia (2018-2025)",
+    "source": "Tourism Malaysia / OpenDOSM",
+    "source_url": "https://data.tourism.gov.my/",
+    "domain": "tourism",
+    "units": "Millions of tourists and RM Billion",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "nominal",
+    "period_start": "2018",
+    "period_end": "2025",
+    "geography": [
+      "Malaysia"
+    ],
+    "columns": [
+      "year",
+      "arrivals_mil",
+      "receipts_rm_bil",
+      "entity"
+    ],
+    "value_columns": [
+      "arrivals_mil",
+      "receipts_rm_bil"
+    ],
+    "entity_column": "entity",
+    "time_column": "year",
+    "notes": "Severe COVID-19 border closure trough in 2021 (0.13M arrivals). Comparing 2024 (25.02M) against 2021 yields +19,146% growth, while vs pre-pandemic 2019 (26.10M) it was -4.14% — classic cherry-picked baseline trap.",
+    "file_name": "dosm_tourism_arrivals.csv",
+    "row_count": 8,
+    "tags": [
+      "tourism",
+      "pelancongan",
+      "tourist arrivals",
+      "ketibaan pelancong",
+      "receipts"
+    ]
+  },
+  {
+    "table_id": "dosm_road_safety_state",
+    "title": "Malaysia Road Traffic Fatalities by State — Total & Per 100,000 Population (2024)",
+    "title_ms": "Kematian Kemalangan Jalan Raya Mengikut Negeri — Jumlah & Per 100,000 Penduduk (2024)",
+    "source": "PDRM / MIROS / OpenDOSM",
+    "source_url": "https://open.dosm.gov.my/data-catalogue/road_safety_state",
+    "domain": "transport",
+    "units": "count and rate per 100k population",
+    "frequency": "annual",
+    "base_year": null,
+    "price_basis": "count",
+    "period_start": "2024",
+    "period_end": "2024",
+    "geography": [
+      "Selangor",
+      "Johor",
+      "Perak",
+      "Sarawak",
+      "Sabah",
+      "Kedah",
+      "Pahang",
+      "Kelantan",
+      "Pulau Pinang",
+      "Negeri Sembilan",
+      "Terengganu",
+      "Melaka",
+      "W.P. Kuala Lumpur",
+      "Perlis"
+    ],
+    "columns": [
+      "state",
+      "road_fatalities",
+      "population_thousands",
+      "year",
+      "fatalities_per_100k"
+    ],
+    "value_columns": [
+      "road_fatalities",
+      "fatalities_per_100k"
+    ],
+    "entity_column": "state",
+    "time_column": "year",
+    "notes": "Selangor has the highest total road fatalities (1,042), but Perak (27.05) and Pahang (25.48) have far higher fatality rates per 100k population than Selangor (14.15) — classic per-capita trap.",
+    "file_name": "dosm_road_safety_state.csv",
+    "row_count": 14,
+    "tags": [
+      "road",
+      "fatalities",
+      "kemalangan",
+      "jalan raya",
+      "per capita",
+      "selangor",
+      "perak",
+      "pahang",
+      "ranking"
+    ]
+  }
+]

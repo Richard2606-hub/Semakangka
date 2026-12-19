@@ -1,0 +1,9 @@
+[project]
+name = "semakangka"
+version = "1.0.0"
+description = "StatCheck-PoT: Retrieval-Grounded, Execution-Verified Program-of-Thought Agent for Numeric News Claims"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

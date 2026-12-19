@@ -1,0 +1,50 @@
+[
+  {
+    "review_id": "rev-pilot-01",
+    "reviewer_alias": "Editor-A (Data Desk)",
+    "claim_id": "MY-001",
+    "claim_text": "Malaysian food prices surged 40% in the last five years (2020 to 2025).",
+    "system_label": "System B",
+    "actual_method": "statcheck_pot",
+    "verdict_shown": "misleading",
+    "accuracy_rating": 5,
+    "transparency_rating": 5,
+    "actionability_rating": 5,
+    "time_saved_rating": 5,
+    "would_publish_with_edits": true,
+    "comments": "Caught the 2014-2025 cherry-picked window immediately and exported clean OpenDOSM code.",
+    "created_at": "2026-12-10T09:15:00+00:00"
+  },
+  {
+    "review_id": "rev-pilot-02",
+    "reviewer_alias": "Editor-A (Data Desk)",
+    "claim_id": "MY-001",
+    "claim_text": "Malaysian food prices surged 40% in the last five years (2020 to 2025).",
+    "system_label": "System A",
+    "actual_method": "direct_llm",
+    "verdict_shown": "true",
+    "accuracy_rating": 1,
+    "transparency_rating": 2,
+    "actionability_rating": 1,
+    "time_saved_rating": 1,
+    "would_publish_with_edits": false,
+    "comments": "Accepted the viral 40% claim without citing actual CPI table numbers.",
+    "created_at": "2026-12-10T09:18:00+00:00"
+  },
+  {
+    "review_id": "rev-pilot-03",
+    "reviewer_alias": "FactChecker-B (BM Desk)",
+    "claim_id": "MY-013",
+    "claim_text": "Gaji penengah pekerja sektor formal Malaysia meningkat hampir 19.2% secara benar selepas inflasi dari 2019 hingga 2025.",
+    "system_label": "System B",
+    "actual_method": "statcheck_pot",
+    "verdict_shown": "misleading",
+    "accuracy_rating": 5,
+    "transparency_rating": 5,
+    "actionability_rating": 4,
+    "time_saved_rating": 5,
+    "would_publish_with_edits": true,
+    "comments": "Very clear nominal (19.16%) vs real (6.69%) breakdown in Bahasa Melayu.",
+    "created_at": "2026-12-11T04:40:00+00:00"
+  }
+]

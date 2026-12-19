@@ -1,0 +1,22 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Generated exports / local runtime artifacts
+data/exports/
+.env
+.env.local
+.DS_Store
+Thumbs.db
